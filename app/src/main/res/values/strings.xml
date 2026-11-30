@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Personal Ride Assistant</string>
+
+    <!-- Bottom Navigation Labels -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_platforms">Platforms</string>
+    <string name="tab_evaluate">Evaluate</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+</resources>
